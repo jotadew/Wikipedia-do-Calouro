@@ -1,0 +1,5 @@
+# Dicas e Sugestões
+- Primeiramente, o Ensalamento pode ser muito confuso no início da sua jornada no Campus, mas basta aos poucos criar o hábito de acessar o site da Campo Real para checar as salas.
+- Além disso, nunca tenha vergonha de perguntar sobre a localização da salas específicas para os balcões de antedimento, eles sempre estão dispostos a te informar da melhor maneira possível!
+- Caso esteja utilizando os computadores dos laboratórios durantes as aulas que pedem o uso de uma máquina, ***sempre*** abra as suas contas e perfis em "abas anônimas" do navegador, pois dessa forma as suas credenciais de login não ficam salvas nos sites que acessou quando você fecha a janela, fazendo com que tenha uma dor de cabeça a menos ao longo prazo. Você nunca mais vai se estressar com a pergunta "Será que deixei a minha conta logada no pc da Campo?!"
+- Os professores estão nas salas a disposição do aluno, ***nunca*** deixe de fazer uma pergunta por medo ou receio. Faça. Só encarando as suas questões que se aprende de verdade :)
